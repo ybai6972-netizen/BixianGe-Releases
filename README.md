@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.13.0
+## 目前正式版 3.14.0
 
-[下載 3.13.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.13.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.13.0)
+[下載 3.14.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.14.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.14.0)
 
-修正宙斯小說網完整目錄、數字相對章節網址與 MangaDex 圖片載入。已於 Android 模擬器抽查正文、切章及漫畫圖片。部分來源仍受網站授權與網路限制。
+瀏覽器分頁列依群組顯示，支援關閉目前分頁、展開群組及新增分頁。已在 Android 模擬器驗證多群組切換與重新啟動還原。
 
-SHA-256：769a0d47dd7a5dfa0720fb563ca3128c8d5d69d827896a1d7a0f0c7f6678e645
+SHA-256：3e4b9374af7dfaa19864275b121e05e6112fb9bf326b2c0af12a51ed00c6c17d
 
 ## 安裝與更新
 
@@ -17,6 +17,7 @@ SHA-256：769a0d47dd7a5dfa0720fb563ca3128c8d5d69d827896a1d7a0f0c7f6678e645
 
 ## 歷史版本
 
+[3.13.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.13.0) · 
 [3.12.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.12.0) · [3.11.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.11.0) · [3.10.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.10.0) · [全部版本](https://github.com/ybai6972-netizen/BixianGe-Releases/releases)
 
 ## 發布安全
