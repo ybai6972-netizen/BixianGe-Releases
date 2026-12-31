@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.11.0
+## 目前正式版 3.12.0
 
-[下載 3.11.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.11.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.11.0)
+[下載 3.12.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.12.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.12.0)
 
-新增獨立直播目錄與公開 HLS 播放、收藏。新增 18comic 漫畫解析，來源目前要求網站驗證，實站閱讀尚未驗證。直播目錄最多 400 筆，付費與私人房間不提供播放。
+修復看書吧公開正文與同章分頁。18comic 目前回傳網站驗證頁，章節及圖片尚未驗證。直播僅提供來源允許的公開串流，目錄上限 400 筆。
 
-SHA-256：84a065237fcf3bca80e48826a6f78694a92fd754e37443ca06192dd9012d1bfb
+SHA-256：874d8edddf4633d11e279a32d0974c0c1bf7caa159a1c123c34141be9ddce8bf
 
 ## 安裝與更新
 
@@ -17,7 +17,7 @@ SHA-256：84a065237fcf3bca80e48826a6f78694a92fd754e37443ca06192dd9012d1bfb
 
 ## 歷史版本
 
-[3.10.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.10.0) · [全部版本](https://github.com/ybai6972-netizen/BixianGe-Releases/releases)
+[3.11.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.11.0) · [3.10.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.10.0) · [全部版本](https://github.com/ybai6972-netizen/BixianGe-Releases/releases)
 
 ## 發布安全
 
