@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.10.0
+## 目前正式版 3.11.0
 
-[下載 3.10.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.10.0/BixianGe.apk) · [本版更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.10.0)
+[下載 3.11.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.11.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.11.0)
 
-新增 MangaDNA 英文漫畫搜尋、公開話數目錄與圖片閱讀。
+新增獨立直播目錄與公開 HLS 播放、收藏。新增 18comic 漫畫解析，來源目前要求網站驗證，實站閱讀尚未驗證。直播目錄最多 400 筆，付費與私人房間不提供播放。
 
-SHA-256：97aaaadb1ebf442ca871ed88ee82231ec38f3eb75adfdd9469ff2011b994df39
+SHA-256：84a065237fcf3bca80e48826a6f78694a92fd754e37443ca06192dd9012d1bfb
 
 ## 安裝與更新
 
@@ -14,6 +14,10 @@ SHA-256：97aaaadb1ebf442ca871ed88ee82231ec38f3eb75adfdd9469ff2011b994df39
 2. 更新時保留舊版，直接安裝同一簽章的新版。建議先匯出書架備份。
 3. 在 App 會員頁開啟版本更新，可檢查、下載並驗證新版。
 4. 若系統提示簽章不符，請停止安裝並確認下載來源，勿直接解除安裝舊版。
+
+## 歷史版本
+
+[3.10.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.10.0) · [全部版本](https://github.com/ybai6972-netizen/BixianGe-Releases/releases)
 
 ## 發布安全
 
