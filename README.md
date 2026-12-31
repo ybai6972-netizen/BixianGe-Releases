@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.8.2
+## 目前正式版 3.8.3
 
-[下載 3.8.2 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.8.2/BixianGe.apk) · [本版更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.8.2)
+[下載 3.8.3 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.8.3/BixianGe.apk) · [本版更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.8.3)
 
-修正閱讀設定、搜尋、漫畫目錄分頁與介面復原。
+改善搜尋分頁與漫畫譯本目錄。
 
-SHA-256：f98d08a82d80bb4f63c5a5ea5ac7413043a94e3897e254e060c500eea5f377ac
+SHA-256：e8078329511f5fe659d3f51a0a868f812771667e410250ee62728aed422fbd5d
 
 ## 安裝與更新
 
