@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.6.0
+## 目前正式版 3.7.0
 
-[下載 3.6.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.6.0/BixianGe.apk) · [本版更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.6.0)
+[下載 3.7.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.7.0/BixianGe.apk) · [本版更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.7.0)
 
-新增來源單站即時實測。版本代碼 53。
+新增來源批次實測及逐站重測。版本代碼 54。
 
-SHA-256：3653c3bc9ea5aa308f7620d0c372c773a3b65d3597e324030d511a3d2ef125c2
+SHA-256：c41eee8c4d7f9172abc0d7183e48f23517c9bea3796bf28b3e236bf591f39adc
 
 ## 安裝與更新
 
