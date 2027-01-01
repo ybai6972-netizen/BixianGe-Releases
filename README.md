@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.16.0
+## 目前正式版 3.17.0
 
-[下載 3.16.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.16.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.16.0)
+[下載 3.17.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.17.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.17.0)
 
-擴充 PikPak 公開分享搜尋與資料夾導覽，改善快取及搜尋限制提示。
+新增小說來源獨立續查與分頁防護，並修正搜尋狀態提示。
 
-SHA-256：fec77d6dd0ff1398faa478f79c6811109395932b949b8126211550ed01328d70
+SHA-256：a57c51dcb8f14b7d29c1c726f9bc4b99a69aeced950be57432bedc0cc72b3dd4
 
 ## 安裝與更新
 
@@ -17,6 +17,7 @@ SHA-256：fec77d6dd0ff1398faa478f79c6811109395932b949b8126211550ed01328d70
 
 ## 歷史版本
 
+[3.16.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.16.0) · 
 [3.15.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.15.0) · 
 [3.14.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.14.0) · 
 [3.13.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.13.0) · 
