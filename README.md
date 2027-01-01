@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.19.0
+## 目前正式版 3.19.1
 
-[下載 3.19.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.19.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.19.0)
+[下載 3.19.1 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.19.1/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.19.1)
 
-漫畫閱讀介面、沉浸狀態框與連續閱讀跳轉修正
+修正漫畫面板外側返回與觸控翻頁
 
-SHA-256：52880911d10fe70e9b93424a2ae859a83e1de9715b6e06b4d32dda4061120e27
+SHA-256：5e29162149d29bdcd066c0632372727f00e866f1a32f18eee5da6b526aa317e1
 
 ## 安裝與更新
 
@@ -17,6 +17,7 @@ SHA-256：52880911d10fe70e9b93424a2ae859a83e1de9715b6e06b4d32dda4061120e27
 
 ## 歷史版本
 
+[3.19.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.19.0) · 
 [3.18.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.18.0) · 
 [3.17.1](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.17.1) · 
 [3.17.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.17.0) · 
