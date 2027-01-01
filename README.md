@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.25.3 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.3) · [Android 視覺測試](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53180510975)
+
+改善書城、閱讀工具與瀏覽器導覽的觸控回饋，支援減少動態效果。
+
+SHA-256：8ab51812272ca88021cd007f89b9954213a84475c0afffa9e893e07f604758c7
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0。
+
 ## 3.25.2 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.2) · [更新設定驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53176937845)
