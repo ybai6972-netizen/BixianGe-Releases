@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.25.2 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.2)
+
+修正更新中心私人授權入口與窄螢幕輸入提示。舊版需先安裝同簽章新版，之後可於會員的 App 版本更新設定僅具 BixianGe Contents 唯讀權限的 GitHub 權杖。儲存後立即檢查。
+
+SHA-256：9ed48820f04c77a9bd4003cbc487c61cb4218030c314d0332ab25c6177b519d5
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0。
+
 ## 3.25.1 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.1) · [Android 驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53173416372)
