@@ -12,7 +12,7 @@ SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.4) · [Android 驗證紀錄](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53169289002)
 
-補齊 TS 影片寫入 Android 媒體庫的格式標記。正式簽章、單元測試與 lint 已核對。完整 Android 播放測試尚待確認。
+補齊 TS 影片寫入 Android 媒體庫的格式標記。正式簽章、單元測試與 lint 已核對。Android API 35 模擬器已驗證公開樣本首幀、持續播放、下載、本機播放與私密空間解鎖。TS 寫入相簿及實體手機尚未驗證。
 
 SHA-256：a9c1544051ef57e0c83d342e9944f56a191798fd4059656cdff921d6570bc9a9
 
