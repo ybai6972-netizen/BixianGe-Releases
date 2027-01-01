@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.24.2 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.2) · [Android 模擬器驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53158508448)
+
+直連影片暫停後，伺服器提供相同強驗證標記及正確範圍時可續傳。已驗證公開樣本的播放首幀、進度、下載、本機播放與私密空間。續傳判斷通過單元測試，Android 端到端續傳及實體手機尚未驗證。
+
+SHA-256：fe805785b8ed7444d4e25b4c4e41ab81ad9534537daca509f587d8a859a8c96c
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0，私人發布頁需專案權限。
+
 ## 3.24.1 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.1) · [Android 播放與下載驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53139869038) · [模擬指紋驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53147551267)
