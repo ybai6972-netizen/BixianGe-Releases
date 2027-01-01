@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.25.6 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.6) · [驗收紀錄](https://github.com/ybai6972-netizen/BixianGe/blob/main/docs/QA_3.25.6.md)
+
+修正小說離線來源分派、下載取消與續傳，改善窄螢幕範圍輸入。
+
+SHA-256：6501a593d9f7572c832fb7be4d5474f834c37826bca1a38f118a47c6fe993527
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0。
+
 ## 3.25.5 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.5) · [Android 視覺測試](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53183151906)
