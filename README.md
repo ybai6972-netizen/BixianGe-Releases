@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.17.1
+## 目前正式版 3.18.0
 
-[下載 3.17.1 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.17.1/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.17.1)
+[下載 3.18.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.18.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.18.0)
 
-搜尋來源狀態支援獨立重試，保留其他搜尋結果並更新續查入口。
+漫畫專用書架、作品詳情、話數目錄與閱讀工具列已更新，並完成 Android 模擬器本機閱讀測試。
 
-SHA-256：8556e1cc044cc014f231cfdfea2f91e3ac53f62d614990b3c4ed5edb4d3519bc
+SHA-256：9c29d5ae1451e375810d7a3bc5edf0f8931c20bbef2f7342c89a247325158df3
 
 ## 安裝與更新
 
@@ -17,6 +17,7 @@ SHA-256：8556e1cc044cc014f231cfdfea2f91e3ac53f62d614990b3c4ed5edb4d3519bc
 
 ## 歷史版本
 
+[3.17.1](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.17.1) · 
 [3.17.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.17.0) · 
 [3.16.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.16.0) · 
 [3.15.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.15.0) · 
