@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.25.5 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.5) · [Android 視覺測試](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53183151906)
+
+瀏覽器連線失敗時提供重試與返回首頁，保留底部導覽。包含窄螢幕與觸控回饋改善。
+
+SHA-256：0ec380756011e88bb82f0053fe4be30ea3fd516f0ddd885cd45f2b4d9b2814b9
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0。
+
 ## 3.25.4 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.4) · [Android 視覺測試](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53181936501)
