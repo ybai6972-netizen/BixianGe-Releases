@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.24.1 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.1) · [Android 播放與下載驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53139869038) · [模擬指紋驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53147551267)
+
+直連影片採用輕量下載。Android 雲端模擬器已驗證公開測試影片首幀、進度、下載、本機進度、私密下載及裝置密碼與模擬指紋解鎖。實體手機尚未驗證。
+
+SHA-256：0723f6741975585edd5f2dcef6abc74bd5265dc76ea88149e34117dd5c7a07e8
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新目前仍為 3.20.0。私人發布頁需專案權限。
+
 ## 3.22.0 私人整合版
 
 瀏覽器新增主影片排序、畫質與下載管理、私密空間及本機播放。私人 APK 與校驗檔已發布於 [3.22.0 私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.22.0)。公開下載與 App 更新仍使用 3.20.0，公開散布前須處理 GPL 對應原始碼義務。
