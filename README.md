@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.25.8 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.8) · [驗收紀錄](https://github.com/ybai6972-netizen/BixianGe/blob/main/docs/QA_3.25.8.md)
+
+改善同作品目錄分頁、取消連線、載入進度與章號缺漏提示。150 項網頁測試通過。
+
+SHA-256：ec8caa37453c9583975f9575399e480b10ff8cf891cf68ff7314f9af43b098a5
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0。
+
 ## 3.25.7 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.7) · [驗收紀錄](https://github.com/ybai6972-netizen/BixianGe/blob/main/docs/QA_3.25.7.md)
