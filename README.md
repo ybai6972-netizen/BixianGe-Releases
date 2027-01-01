@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.24.4 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.4) · [Android 驗證紀錄](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53169289002)
+
+補齊 TS 影片寫入 Android 媒體庫的格式標記。正式簽章、單元測試與 lint 已核對。完整 Android 播放測試尚待確認。
+
+SHA-256：a9c1544051ef57e0c83d342e9944f56a191798fd4059656cdff921d6570bc9a9
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0，私人發布頁需專案權限。
+
 ## 3.24.3 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.3) · [Android 驗證紀錄](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53167345379)
