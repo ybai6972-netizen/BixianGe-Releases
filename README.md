@@ -8,6 +8,16 @@
 
 SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 
+## 3.24.3 私人正式簽章版
+
+[私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.3) · [Android 驗證紀錄](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53167345379)
+
+修正下載影音寫入 Android 媒體庫時的格式標記。正式簽章、單元測試及 lint 已核對。Android 端到端測試受測試環境網路中斷影響，尚未確認本版完整播放流程。
+
+SHA-256：711306794c011361c9270ea72e6dedc5b595077dc1c3925b1b63fcde873381b
+
+此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0，私人發布頁需專案權限。
+
 ## 3.24.2 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.24.2) · [Android 模擬器驗證](https://github.com/ybai6972-netizen/BixianGe/actions/runs/53158508448)
