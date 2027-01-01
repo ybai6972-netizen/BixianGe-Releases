@@ -17,7 +17,8 @@ SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
 SHA-256：6f443ce3d191f12e9da00caa1a3c09b3782b500e066ed39deb3c3d55a59fdad7
 
 此版含 GPL 元件，公開散布前須完成對應原始碼義務核對。公開下載與自動更新維持 3.20.0。
-\n## 3.25.6 私人正式簽章版
+
+## 3.25.6 私人正式簽章版
 
 [私人發布頁](https://github.com/ybai6972-netizen/BixianGe/releases/tag/v3.25.6) · [驗收紀錄](https://github.com/ybai6972-netizen/BixianGe/blob/main/docs/QA_3.25.6.md)
 
