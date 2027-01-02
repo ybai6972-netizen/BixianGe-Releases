@@ -1,12 +1,12 @@
 # 筆仙閣 BixianGe 正式版下載
 
-## 目前正式版 3.20.0
+## 目前正式版 3.25.9
 
-[下載 3.20.0 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.20.0/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.20.0)
+[下載 3.25.9 APK](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/download/v3.25.9/BixianGe.apk) · [更新說明](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.25.9)
 
-瀏覽器下載提供檔案大小、勾選、畫質選項與來源檢查。
+公開版支援直接影片下載與瀏覽器。平台專用解析與影音合併請使用私人完整版。
 
-SHA-256：9eb5c66d0b1e0bfafde317afacf6da6b414fb9d93dda065d830ce95694ae444c
+SHA-256：73e72a615f3f0b1f8e739b2c399327de2f76436f6f8a69c497da20b225ce6b09
 
 ## 3.25.8 私人正式簽章版
 
@@ -157,6 +157,7 @@ SHA-256：0723f6741975585edd5f2dcef6abc74bd5265dc76ea88149e34117dd5c7a07e8
 
 ## 歷史版本
 
+[3.20.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.20.0) · 
 [3.19.1](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.19.1) · 
 [3.19.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.19.0) · 
 [3.18.0](https://github.com/ybai6972-netizen/BixianGe-Releases/releases/tag/v3.18.0) · 
